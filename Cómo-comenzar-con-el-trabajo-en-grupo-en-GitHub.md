@@ -12,5 +12,7 @@
 * Completa el apartado de Nombre, Apellido y usuario de GitHub.  
    Ej: Julia Uruel @Juliauru.
 * Completa el objetivo del trabajo. No se trata de explicar que quieres aprender, sino cual es el fin del proyecto.
+* **NOTA:** En determinados editores de texto en la web, se utilizan un lenguaje concreto para dar estilo al texto, es MarkDown. A continuación, una pequeña guía para principiantes: (Próximamente link)
 7. Una vez editado, comprueba los cambios y haz un commit. Si estás en Desktop, tendrás que hacer Commit+Push(+Pull).
+
  
