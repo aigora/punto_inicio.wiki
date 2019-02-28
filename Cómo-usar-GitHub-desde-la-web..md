@@ -1,7 +1,7 @@
 ## Cómo utilizar github desde la web. 
  Acceso web
 (https://github.com/)
- 
+
 Una vez accedéis al enlace, os registráis pulsando el botón de Sign Up.
 Una vez hecho esto, accedéis a moodle y realizáis el registro accediendo al link hacia github classroom. 
 Esto os va a permitir vincular vuestra cuenta institucional con el grupo de Github que existe para la asignatura. _Estos pasos sólo debéis realizarlos la primera vez._ 
@@ -50,7 +50,7 @@ Puntos básicos antes de realizar un cambio en AIGORA
       
 2. En la cabecera del archivo .c escribe tu nombre, el grupo al que perteneces y una breve descripción que detalle el objetivo del programa que has realizado.
     Plantilla:
-    ``` 
+    ********``` ********
     /* Autor:
         Grupo:
         Descripción:*/
