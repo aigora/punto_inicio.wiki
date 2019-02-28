@@ -19,7 +19,7 @@ Seleccionar el que queráis, pero recordad que abajo podéis seleccionar la "rut
 
 Una vez clonado, lo primero que tenéis que tener hacer es familiarizaros con el menú de Github Desktop. 
 
-![](https://github.com/aigora/punto_inicio/blob/master/images/Menu%20Desktop.png)
+![](https://github.com/aigora/punto_inicio/blob/06444e1e874197ace238128ecf92265b45a504ed/images/Menu%20Desktop.png)
 
 - Arriba a la izquierda en verde, tenéis la pestaña de repos. Desde aquí podéis seleccionar el repo en el que estéis trabajando, en caso de tener varios, y filtrarlos si hacéis click sobre ella.
 
