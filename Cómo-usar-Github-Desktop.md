@@ -23,11 +23,11 @@ Una vez clonado, lo primero que tenéis que tener hacer es familiarizaros con el
 
 - Arriba a la izquierda en verde, tenéis la pestaña de repos. Desde aquí podéis seleccionar el repo en el que estéis trabajando, en caso de tener varios, y filtrarlos si hacéis click sobre ella.
 
-- Debajo de esta pestaña tenéis dos con nombre **Changes** y **History**. Changes sirve para ver los cambios efectuados en el repositorio local desde Desktop, y la seleccionáis, más abajo está la pestaña de commit (entraremos en detalle más adelante) 
+- Debajo de esta pestaña tenéis dos con nombre **Changes** y **History**. Changes sirve para ver los cambios efectuados en el repositorio local desde Desktop desde la ventana principal de Desktop (en amarillo), y la seleccionáis, más abajo en rojo está la pestaña de commit (entraremos en detalle más adelante) 
 Como véis, pone 0 changed files porque de momento no se ha cambiado nada en local, pero irá registrando los cambios para poder visualizarlos bien. 
 
 - La otra pestaña es **History**. En ella váis a encontrar todos los commits efectuados en el repositorio. Esto os va a servir para ver la evolución del repo a lo largo del tiempo.
-Cuando seleccionéis uno de estos commits, váis a poder ver los cambios efectuados en el mismo, lo que os va a dar la idea de la evolución de los mismos.
+Cuando seleccionéis uno de estos commits, váis a poder ver los cambios efectuados en el repo desde la ventana principal de Desktop (en amarillo), lo que os va a dar la idea de la evolución de los mismos.
 
 - Hay otra pestaña superior en la que pone : __Current branch master__. De momento vamos a pasar de esto.
 
