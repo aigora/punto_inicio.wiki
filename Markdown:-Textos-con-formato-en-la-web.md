@@ -3,13 +3,14 @@ Se trata de una serie de convenciones para conseguir en estos archivos crear lis
 A continuación, se expondrá la forma de dar formato a elementos básicos que darán un resultado mucho más estético a nuestro texto.
 
 ### Negrita y cursiva
-- Para poner un texto en cursiva se debe poner un guión bajo (_) a cada lado del texto a resaltar. 
-  * Ej: ( _ + ejemplo + _ )-> _ejemplo_
-- Para resaltar un texto en negrita se deben poner dos asteriscos a cada lado del texto a resaltar.
-  * Ej: ( ** + ejemplo + ** )-> **ejemplo**
+- Para poner un texto en cursiva se debe poner un guión bajo `_` a cada lado del texto a resaltar. 
+> Escribiendo \_ejemplo\_ obtienes _ejemplo_
+- Para resaltar un texto en negrita se deben poner dos asteriscos `**` a cada lado del texto a resaltar.
+> Escribiendo \**ejemplo\** obtienes **ejemplo**
 ### Encabezados y títulos
 - Para cambiar el formato de una frase que queramos poner como título se debe poner al principio de línea tantas almohadillas como tenga el grado del título a realizar. Así, el primer título tendrá solo una, el primer subapartado tendrá dos y así sucesivamente.
-  * Ej:  (##### + Título) o (### + Título)
+> \##### Título
+> \### Título
 ### Listas 
 - Para poder poner enumeraciones se utiliza el guión o el asterisco. Si se quieren hacer enumeraciones jerárquicas se debe poner un espacio y un nuevo asterísco, así se reconocerá la jerarquía (No se debe usar el tabulador). Se debe poner un espacio entre el guión o asterísco y el texto.
   * Ej: (* + Lista1, espacio + * + Lista2, espacio + espacio + * + Lista3)
