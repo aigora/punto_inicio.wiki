@@ -34,4 +34,37 @@ Cuando seleccionéis uno de estos commits, váis a poder ver los cambios efectua
 - La última ventana es un botón que os va a servir para sincronizar vuestro contenido local con el contenido en la "nube" y viceversa. 
 Cuando tengáis que traeros información nueva os pondrá cosas como __fetch__ o __pull__ y cuando tengáis que subir archivos pondrá __push__. Iremos viéndolo a lo largo del tutorial.
 
+Perfecto, vamos ahora a realizar modificaciones sobre nuestro repositorio de manera local. Para ello vamos a la ventana 
+**History** y elegimos el commit más reciente. En él encontraremos el archivo que queremos cambiar, pero si no, estará en un commit anterior 
+> Recordad que los commits solo guardan CAMBIOS y si no habéis cambiado ese fichero en el commit más reciente, habrá un cambio en un commit anterior necesariamente
+
+Ahora clickaremos en el archivo con click derecho y seleccionamos __show in explorer__ en Windows o __Find__  en Mac. 
+Una vez nos lo encuentre, si es un archivo de texto, podemos abrirlo con el bloc de notas sin problema (Aunque es incómodo ahora lo abriremos de otra forma más adelante.
+![](https://github.com/aigora/punto_inicio/blob/master/images/show_in_explorer.png)
+
+Una vez abierto con el bloc de notas, hacemos algún cambio y le damos a guardar.
+Hecho esto, volvamos a Github Desktop, ¡se ha producido un cambio en la pestaña **Change(1)**!
+
+Ahora tenéis que darle un título a vuestro commit y le dáis a commit.
+Una vez hecho esto, os aparecerá un nuevo commit en la pestaña **History** y en la barra superior de Desktop, un recuadro que pondrá: __Push Origin__ (Os aparecerá publish repo en caso de que no hayáis subido nada a vuestro repo aún).
+Con ésto, váis a subir vuestro repositorio local a la nube (remoto). 
+
+En cuanto se complete os podéis ir a vuestro repo en la web de GitHub para aseguraros que los cambios se han subido. 
+
+Vamos a trabajar ahora con un archivo de C para ver cómo podéis programar desde Dev C++ y de lo único que debéis preocuparos es de ir actualizando vuestro repo local con vuestro remoto. 
+Recordad que podéis recuperar cualquier archivo que borréis así que ved vuestro repositorio local como una zona de trabajo segura en la que muy raro es borrar totalmente algo de forma irreversible.
+
+### Dev C++ y GitHub
+
+- Abrimos Dev C++ y creamos un archivo de código fuente de C (source file)
+- Ahora vamos a nuestro repositorio local, cuyo camino o "path" podemos obtener haciendo click en la pestaña de repositorios y seleccionando el nuestro con un click derecho eligiendo show in explorer.
+> Por ejemplo el mío es C:/Usuarios/Miguel/Documentos/GitHub/Prueba1
+Debemos guardar nuestro archivo en C en nuestro repositorio local desde Dev C++ -> File -> Save as -> Guardamos en el repo local.
+
+Veremos que no sólo se ha generado un cambio en la pestaña **Changes** de Desktop, sino que frente a cualquier cambio guardado en Dev C++, el cambio se aplicará en Desktop (Recordad que si no se guarda aparece un icono [*] sobre el archivo de código fuente de Dev C++ y por tanto no se actualiza en Desktop)
+
+Una vez se haya guardado el .c que queremos, repetimos lo que hemos hecho con el archivo de texto antes: 
+Commit -> Push -> Verificar que se ha subido a la Web.
+
+A partir de ahora, ésta será la forma en que modificaréis vuestro trabajo.c empleando Desktop.
 
