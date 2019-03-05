@@ -1,4 +1,4 @@
-## Cómo utilizar github desde la web. 
+## Cómo utilizar GitHub desde la web 
  Acceso web
 (https://github.com/)
 
@@ -50,7 +50,7 @@ Puntos básicos antes de realizar un cambio en AIGORA
       
 2. En la cabecera del archivo .c escribe tu nombre, el grupo al que perteneces y una breve descripción que detalle el objetivo del programa que has realizado.
     Plantilla:
-    ********``` ********
+    ``` 
     /* Autor:
         Grupo:
         Descripción:*/
