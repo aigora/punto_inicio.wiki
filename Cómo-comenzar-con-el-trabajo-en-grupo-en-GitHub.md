@@ -12,6 +12,8 @@
     * Título del trabajo, y una breve descripción.
     * Apartado de Nombre, Apellido y usuario de GitHub.  Ej: Julia Uruel @Juliauru.
     * Objetivo del trabajo. No se trata de explicar que quieres aprender, sino cual es el fin del proyecto.
-Este fichero usa el lenguaje de formato MarkDown. En esta [guía](https://guides.github.com/features/mastering-markdown/) explican cómo dar formato a listas, títulos, resaltados, etc.
+
+Este fichero usa el lenguaje de formato MarkDown. En esta [guía](https://github.com/aigora/punto_inicio/wiki/Markdown:-Textos-con-formato-en-la-web) os explicamos los puntos básicos sobre cómo dar formato a listas, títulos, resaltados, etc.
+
 7. A continuación, en GitHub Desktop: confirma los cambios **commit**, actualiza la copia local **pull**, y sube los cambios al repositorio **push**. 
 > Si aún no tienes control sobre GitHub Desktop, podéis editar el `README.md` directamente en la web, accediendo a la página del repositorio. Aunque esta opción es aceptable de forma temporal, no es recomendable para trabajar con el repositorio.
