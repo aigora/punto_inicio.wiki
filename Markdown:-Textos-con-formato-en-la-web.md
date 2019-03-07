@@ -13,6 +13,7 @@ A continuación, se expondrá la forma de dar formato a elementos básicos que d
 ### Listas 
 - Para poder poner enumeraciones se utiliza el guión o el asterisco. Si se quieren hacer enumeraciones jerárquicas se debe poner un espacio y un nuevo asterísco, así se reconocerá la jerarquía (No se debe usar el tabulador). Se debe poner un espacio entre el guión o asterísco y el texto.
 > Escribiendo y dejando cada vez un espacio más entre el margen y el asterisco se obtiene: 
+
 >\* Lista1  
 >\* Lista2  
 >\*Lista3
