@@ -1,4 +1,4 @@
-# ¡Bienvenido a la Wiki de Github y trabajos de la UPM!
+# ¡Bienvenido a la Wiki de Github y trabajos de la ETSIDI-UPM!
 
 ## Aquí te vamos a mostrar la guía de cómo usar GitHub para realizar colaboraciones y proyectos.
 
@@ -10,4 +10,4 @@ Aquí adjuntamos las páginas existentes con los temas por aprender:
 - 4 [Trabajo en Grupo con GitHub](https://github.com/aigora/punto_inicio/wiki/3.-C%C3%B3mo-usar-Github-Desktop)
 
 ### Extras:
-- [Markdown y estilos en Readme.md y wikis](https://github.com/aigora/punto_inicio/wiki/Markdown:-Textos-con-formato-en-la-web)
+- [Markdown y estilos en README.md y wikis](https://github.com/aigora/punto_inicio/wiki/Markdown:-Textos-con-formato-en-la-web)
