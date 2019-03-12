@@ -1,3 +1,5 @@
+Markdown
+--
 Markdown es una sintaxis que nos permite dar formato a archivos de texto plano, como puede ser en nuestro caso el `README.md`. 
 Se trata de una serie de convenciones para conseguir en estos archivos crear listas, texto en negrita, texto en cursiva, incluir imágenes o _links_ con total facilidad.
 A continuación, se expondrá la forma de dar formato a elementos básicos que darán un resultado mucho más estético a nuestro texto.
