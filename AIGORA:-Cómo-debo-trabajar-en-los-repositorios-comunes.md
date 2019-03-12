@@ -1,5 +1,3 @@
-¿Qué es AIGORA y para qué sirve?
---
 AIGORA es un proyecto para compartir código entre todos los alumnos que están cursando Informática en el segundo semestre en la ETSIDI. En un principio, AIGORA tiene dos utilidades: compartir código en los **repositorios comunes** y ser la plataforma para subir y actualizar el código de vuestros **trabajos en grupo**.
 
 Está claro que a programar se aprende programando, pero dado que las soluciones a los problemas de programación que os planteéis no son únicas, esta plataforma os ayudará a asimilar conceptos viendo y analizando el código de vuestros compañeros, así como indicándoles posibles mejoras o simplificaciones. Estos ejercicios los podéis ver y subir a los repositorios comunes que están divididos según su tema principal:
