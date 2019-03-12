@@ -53,7 +53,7 @@ se obtiene una lista ordenada:
 2. Ejemplo2
 
 ### Links
-- Para poner un _link_ oculto, y que aparezca un texto resaltado donde poder acceder, se debe poner entre corchetes el texto y seguido, sin espacios, y entre paréntesis el _link_.
+- Para poner un _link_ oculto, y que aparezca un texto resaltado donde poder acceder, se debe poner entre corchetes el texto y seguido, sin espacios y entre paréntesis, el _link_.
 
 Escribiendo `[Ejemplo] (https://www.google.com/)` se obtiene [Ejemplo](https://www.google.com/).
 
