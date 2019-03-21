@@ -24,7 +24,7 @@ Subir contenido a la Wiki y dar formato al texto
 * La Wiki debe editarse siempre desde la Web porque no es un archivo portable. 
 * Sigue los criterios para dar formato _MarkDown_. Podéis ver un resumen de los aspectos fundamentales del estilo en esta página de la Wiki del _Punto_inicio_ : [Markdown](https://github.com/aigora/punto_inicio/wiki/ANEXO:-C%C3%B3mo-dar-formato-al-texto-del-archivo-README.md.-Markdown)
 A continuación expondremos los puntos extra básicos que podéis necesitar para la Wiki de vuestro trabajo.
-#### Incluir imágenes
+### Incluir imágenes
 Para poder poner imágenes en vuestra Wiki debéis en primer lugar subir las fotos a una carpeta llamada _Images_ que crearéis en el repositorio. Después simplemente se hace referencia a la ubicación del archivo en GitHub con su _link_ y el siguiente formato:
 ````
 ![](https://github.com/aigora/punto_inicio/blob/master/images/Ejemplo_Wiki.png)
@@ -37,14 +37,17 @@ El _link_ que debéis introducir es el que se obtiene al pinchar sobre la imagen
 
 ![](https://github.com/aigora/punto_inicio/blob/master/images/Link_Imagen.png)
 
-#### Incluir fragmentos de código 
+### Incluir fragmentos de código 
 Es importante que si incluis fragmentos del código para explicarlo o exponerlo quede diferenciado del resto del texto. Para ello,
 * Si vais a introducir una linea de código dentro del texto, por ejemplo,
 
 "A la función `void Perfil(cliente)` se le pasa como argumento una estructura que contiene los datos del cliente para mostrarlos por pantalla"
 
-Debéis poner la línea de código entre comillas invertidas (o acentos graves):
+Debéis poner la línea de código entre comillas invertidas (o acentos graves) y conseguiréis un resultado como el de la oración anterior:
 ````
 `void Perfil(cliente)`
 ````
+Si en vez de una línea dentro del código queréis poner un bloque de código, el formato es el siguiente:
+[Continuará]
+
 
