@@ -8,6 +8,7 @@ Además, debéis incluir una **Wiki** donde expliquéis los resultados que habé
 
 * Una Wiki es una página de Internet donde múltiples usuarios pueden editar el contenido de la misma de manera rápida y sencilla.
 * Puedes acceder a la Wiki de cualquier repositorio desde las pestañas superiores de la página.
+
 ![](https://github.com/aigora/punto_inicio/blob/master/images/Lugar_Wiki.png)
 
 ¿Qué tenéis que exponer en la Wiki de vuestro repositorio?
@@ -48,6 +49,5 @@ Debéis poner la línea de código entre comillas invertidas (o acentos graves) 
 `void Perfil(cliente)`
 ````
 Si en vez de una línea dentro del código queréis poner un bloque de código, el formato es el siguiente:
-[Continuará]
-
+* Debéis poner tres
 
