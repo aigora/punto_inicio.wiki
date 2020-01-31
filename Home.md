@@ -5,7 +5,7 @@
 Aquí adjuntamos las páginas existentes con los temas por aprender:
 
 
- 1. [Cómo asociar tu cuenta de GitHub a la cuenta de GitHub Classroom](https://github.com/aigora/punto_inicio/wiki/1.-C%C3%B3mo-asociar-tu-cuenta-de-GitHub-a-la-cuenta-de-GitHub-Classroom)
+ 1. [Cómo abrir una cuenta en GitHub y asociarla a GitHub Classroom](https://github.com/aigora/punto_inicio/wiki/1.-C%C3%B3mo-abrir-una-cuenta-en-GitHub-y-asociarla-a-GitHub-Classroom)
  1. [Cómo usar GitHub desde la Web](https://github.com/aigora/punto_inicio/wiki/2.-C%C3%B3mo-usar-GitHub-desde-la-web)
  1. [Cómo usar GitHub Desktop](https://github.com/aigora/punto_inicio/wiki/3.-C%C3%B3mo-usar-Github-Desktop)
 
